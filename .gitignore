@@ -1,0 +1,22 @@
+# Compilados
+*.exe
+*.dll
+*.o
+*.ppu
+*.a
+*.or
+
+# Pastas de saída do Lazarus
+lib/
+backup/
+
+# Arquivos de sessão e temporários
+*.bak
+*.lps
+*.identcache
+*.dbg
+*.rst
+
+# Banco de dados gerado em runtime
+*.db
+*.db-journal
