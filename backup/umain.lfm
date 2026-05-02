@@ -1,0 +1,26 @@
+object frmMain: TfrmMain
+  Left = 350
+  Height = 267
+  Top = 250
+  Width = 341
+  Caption = 'frmMain'
+  ClientHeight = 267
+  ClientWidth = 341
+  LCLVersion = '4.6.0.0'
+  object btnConectar: TButton
+    Left = 117
+    Height = 25
+    Top = 189
+    Width = 75
+    Caption = 'Conectar'
+    TabOrder = 0
+    OnClick = btnConectarClick
+  end
+  object lblStatus: TLabel
+    Left = 69
+    Height = 15
+    Top = 55
+    Width = 45
+    Caption = 'lblStatus'
+  end
+end
